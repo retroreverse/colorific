@@ -27,3 +27,16 @@ python3 build.py --target utils  # support utilities only
 ```
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
+
+## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+
+> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+
+- **Preserved original bugs / `(sic)` quirks:**
+  - `RALCLR.C`: /* (sic) never used, nor is the last */
+  - `RALCLR.C`: /* (sic) */
+  - `RALCLR.C`: /* (sic) */
+  - `RALCLR.C`: /* (sic) */
+  - `RALCLR.C`: /* (sic) */
+  - `RALCLR.C`: /* (sic) */
+
