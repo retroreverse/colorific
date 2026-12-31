@@ -134,7 +134,6 @@ char *outbuf;                      /* line as converted                    */
 /*
  * Initialize the module.
  * Allocate the work buffers, register the text variables, read the options.
- * Original address: 0002:0000.
  */
 void EXPORT
 init__iltdcolor(void)
@@ -410,7 +409,6 @@ init__iltdcolor(void)
 
 /*
  * Read the options again, for the HWS Message File Reloader.
- * Original address: 0002:12B0.
  */
 void EXPORT
 reload__ralclr(void)
@@ -420,7 +418,6 @@ reload__ralclr(void)
 
 /*
  * Read the options, prepare the commands and help texts, check activation.
- * Original address: 0002:12BD.
  */
 void
 loadopts(void)
@@ -477,7 +474,6 @@ loadopts(void)
 /*
  * Greet a user who logs on; at the first logon, install the global command.
  * All other modules have installed theirs by then, so ours can go first.
- * Original address: 0002:1513.
  */
 int
 clrlon(void)
@@ -499,7 +495,6 @@ clrlon(void)
 /*
  * Handle a line of input: show help, obey "\x", or convert the line.
  * Return 1 if the line is used up, 0 to pass it on, -1 if nothing is left.
- * Original address: 0002:1590.
  */
 int
 clrglo(void)
@@ -551,7 +546,6 @@ clrglo(void)
  * Convert the codes in a line; global is 1 for the input line, or 0 for the
  * text in inpcpy, with the result in savinp.  Nothing in this module uses 0.
  * Return 0, or -1 if the line had codes only.
- * Original address: 0002:175B.
  */
 int
 convert(int global)
@@ -846,7 +840,6 @@ convert(int global)
 /*
  * Read the three-digit character code at a position in the line.
  * Return the character, DISABLED if the sysop does not allow it, or 0.
- * Original address: 0002:1DCB.
  */
 char
 chkasc(int pos)
@@ -875,7 +868,6 @@ chkasc(int pos)
 /*
  * Add a colour sequence to the output; code is its last part, with the "m".
  * Reset or set brightness first if it changes.  Return the new brightness.
- * Original address: 0002:1E52.
  */
 int
 setclr(int cur,int bright,char *code)
@@ -904,7 +896,6 @@ setclr(int cur,int bright,char *code)
 
 /*
  * Close the message file at system shutdown.
- * Original address: 0002:1ED8.
  */
 void
 clrfin(void)
@@ -915,7 +906,6 @@ clrfin(void)
 /*
  * Check the activation code against the registration number of the system.
  * regtab holds digit positions and weights; the arithmetic is the vendor's.
- * Original address: 0002:1EF0.
  */
 int
 chkact(char *actcode,char *regtab)
@@ -947,7 +937,6 @@ chkact(char *actcode,char *regtab)
 
 /*
  * Install a global command handler ahead of all the others.
- * Original address: 0002:2235.
  */
 void
 glbfirst(int (*rouptr)(void))
@@ -968,7 +957,6 @@ glbfirst(int (*rouptr)(void))
 
 /*
  * Text variable CLR_CHAR: the prefix of the commands.
- * Original address: 0002:22C1.
  */
 char *
 clrchar(void)
@@ -978,7 +966,6 @@ clrchar(void)
 
 /*
  * Text variable CLR_ABRT: the command to leave a line alone.
- * Original address: 0002:22DB.
  */
 char *
 clrabrt(void)
@@ -1252,7 +1239,6 @@ ASCVAR(asc254,254,"\376")
 
 /*
  * Text variable CLR_INPUT: the current input line.
- * Original address: 0002:3DBF.
  */
 char *
 clrinput(void)
