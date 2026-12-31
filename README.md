@@ -10,11 +10,11 @@ Unified MajorBBS / Worldgroup source repository (DOS + NT + support utilities).
 | **DLL / Binary ID(s)** | `RALCLR.DLL` |
 | **Version(s)** | 3.0 |
 | **DOS Platform** | Yes (BC++ 3.1 NE16) |
-| **NT Platform** | No |
+| **NT Platform** | Yes (BC++ 5.0 PE32 — new Worldgroup 3.x NT port) |
 | **DOS Byte-Exact** | Whole-DLL Exact |
-| **NT Byte-Exact** | N/A |
+| **NT Byte-Exact** | N/A (new NT port; no original NT binary) |
 | **Humanization** | Full |
-| **Source Unification** | Single-platform clean repository |
+| **Source Unification** | Unified single-source DOS + NT repository |
 | **Support Utilities** | None |
 
 ## Build & Verification

@@ -107,7 +107,11 @@ struct module ralclr={             /* module interface block               */
 };
 
 int clrstt;                        /* module number                        */
+#ifdef GCWINNT
+HMCVFILE clrmb;                    /* message file block                   */
+#else
 FILE *clrmb;                       /* message file block                   */
+#endif
 char clrkey;                       /* prefix of the commands (CLDKEY)      */
 char abrkey;                       /* command to leave a line alone        */
 char hlpcmd[4];                    /* "\?"    help                         */

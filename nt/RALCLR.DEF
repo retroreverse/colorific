@@ -1,0 +1,4 @@
+LIBRARY RALCLR
+EXPORTS
+    _init__iltdcolor @1
+    _reload__ralclr @2
